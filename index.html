@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="A cute and playful hug request page with animations and music" />
+  <title>Hug Request 🤗💖</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Quicksand:wght@400;500;600;700&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <!-- Floating background particles -->
+  <div class="bg-particles" id="bgParticles"></div>
+
+  <!-- Floating emoji decorations -->
+  <div class="floating-emojis" id="floatingEmojis"></div>
+
+  <!-- Hearts canvas for celebration -->
+  <canvas id="heartsCanvas"></canvas>
+
+  <!-- Main content -->
+  <main class="container" id="mainContainer">
+    <div class="card" id="mainCard">
+      <div class="card-glow"></div>
+
+      <!-- Request content -->
+      <div class="content" id="requestContent">
+        <div class="emoji-bounce">🤗</div>
+        <h1 class="title" id="mainTitle">
+          Oye Gudde ek hug chahiye 🤗…<br />
+          <span class="highlight">please de degi na?</span>
+        </h1>
+        <p class="subtitle" id="mainSubtitle">
+          Sirf ek hug... zyada kuch nahi 🥺
+        </p>
+        <div class="buttons" id="buttonGroup">
+          <button class="btn btn-yes" id="btnYes" onclick="handleYes()">
+            Yes ❤️
+          </button>
+          <button class="btn btn-no" id="btnNo" onclick="handleNo()">
+            No 😢
+          </button>
+        </div>
+        <div class="no-counter" id="noCounter"></div>
+      </div>
+
+      <!-- Success content (hidden initially) -->
+      <div class="content success-content hidden" id="successContent">
+        <div class="success-emoji">🤗</div>
+        <h1 class="title success-title" id="successTitle">
+          Awww thank you so much 🥺💖
+        </h1>
+        <p class="subtitle success-subtitle">
+          tum best ho 🤗❤️
+        </p>
+        <div class="heart-rain" id="heartRain"></div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Music is generated via Web Audio API in script.js - no external files needed -->
+
+  <script src="script.js"></script>
+</body>
+
+</html>
